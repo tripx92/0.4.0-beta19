@@ -51,7 +51,7 @@ fun PureSubExtCard(ui: UiState, t: TrackUi, bindCol: androidx.compose.ui.graphic
     @Composable fun K(id: Int, name: String, text: String, default: Float, edit: NumEdit? = null) {
         Knob(name, x[id], text, Pal.green, { ui.setExt(t, id, it) }, default = default, edit = edit)
     }
-    DeviceCardPublic("SUB · PHASE / DUCK / ATTACK", Pal.green, Modifier.width(4 * 60.dp + 24.dp * 4)) {
+        DeviceCardPublic("SUB · PHASE / DUCK / ATTACK", Pal.green, Modifier.width(60.dp * 4 + 24.dp * 4)) {
         Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
             Btn("Phase Reset", x[PS_RESET] > 0.5f, Modifier.width(96.dp).height(26.dp), Pal.green) { ui.setExt(t, PS_RESET, if (x[PS_RESET] > 0.5f) 0f else 1f) }
             Btn("Mono", x[PS_MONO] > 0.5f, Modifier.width(54.dp).height(26.dp), Pal.green) { ui.setExt(t, PS_MONO, if (x[PS_MONO] > 0.5f) 0f else 1f) }
